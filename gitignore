@@ -1,0 +1,20 @@
+# Node
+/node_modules
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# Media / archives
+*.zip
+*.mp4
+*.mov
+*.csv
+
